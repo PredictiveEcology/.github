@@ -12,8 +12,7 @@ we'll move it.
 ## Making a change
 
 1. Fork the repository, or make a branch if you have write access.
-2. If the repository has a `development` branch, branch from it and open your pull request
-   against it. `main` only changes when a release is made.
+2. If the repository has a `development` branch, open your pull request against it.
 3. Keep a pull request to one change, and say in a sentence or two what it does and why.
 4. If you fix a bug, a test that shows it is very welcome, but not required.
 
